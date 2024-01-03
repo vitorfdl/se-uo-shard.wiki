@@ -35,7 +35,7 @@
   * [Sistema de Combate]
   * [POL100 Engine Documentation](https://docs.polserver.com/pol100/)
 
-[![Patreon](https://raw.githubusercontent.com/wiki/ocornut/imgui/web/patreon_02.png)](http://www.patreon.com/classicuo)
+[![Support me on Patreon](https://img.shields.io/endpoint.svg?url=https%3A%2F%2Fshieldsio-patreon.vercel.app%2Fapi%3Fusername%3Dsussurroseternos%26type%3Dpatrons%26suffix%3Dguardi%25C3%25B5es&style=plastic)](https://patreon.com/sussurroseternos)
 
 <center>
 <a href="https://discord.gg/kKJB2wD5gS">
