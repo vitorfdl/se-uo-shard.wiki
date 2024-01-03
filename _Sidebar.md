@@ -21,4 +21,4 @@
   * [Classes e Profissões](https://github.com/vitorfdl/se-uo-shard/wiki/Configura%C3%A7%C3%A3o-de-Ra%C3%A7as,-Classes,-Profiss%C3%B5es-e-Habilidades)
   * Sistema de Habilidades
   * [Sistema de Combate]
-  * [POL100 Engine Documentation](https://docs.polserver.com/pol100/configfiles.php)
+  * [POL100 Engine Documentation](https://docs.polserver.com/pol100/)
