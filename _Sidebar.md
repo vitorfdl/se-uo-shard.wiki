@@ -3,8 +3,20 @@
   * Criando NPC's
   * Criando Itens Unicos
   * Configurando Yggdrasil/Spawns
+    * Criando Monstros
+    * O que é LootGroup
+    * Yggdrasil Dungeon
+    * Yggdrasil Spots
+      * Grupo de NPCs
+      * Tipos de NPCs
+    * Yggdrasil Spawnpoints & Tesouros
+      * Eventos Dinâmicos
+      * Sistema de BOSS
   * Configurando Nexus/Nodes
-  * Configurando Spawns
+    * Criando Nodes
+    * Node Quests
+    * Yggdrasil nest
+  * Configurando Reagentes
   * Configurando Mineração
   * Configurando Pescaria
   * Configurando Quests
