@@ -37,6 +37,8 @@
 
 [![Patreon](https://raw.githubusercontent.com/wiki/ocornut/imgui/web/patreon_02.png)](http://www.patreon.com/classicuo)
 
+<center>
 <a href="https://discord.gg/kKJB2wD5gS">
         <img src="https://img.shields.io/discord/1189026305082146826?logo=discord"
             alt="Discord"></a> 
+</center>
