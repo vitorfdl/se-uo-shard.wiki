@@ -28,7 +28,8 @@
   * Nexus e Nodes
     * Facções 
 * Desenvolvimento
-  * Convenções de Código
+  * [Convenções de Código](https://github.com/vitorfdl/se-uo-shard/wiki/Conven%C3%A7%C3%B5es-de-C%C3%B3digo)
+  * [Estrutura de Arquivos](https://github.com/vitorfdl/se-uo-shard/wiki/Estrutura-de-Arquivos)
   * Interface/Gumps
   * [Classes e Profissões](https://github.com/vitorfdl/se-uo-shard/wiki/Configura%C3%A7%C3%A3o-de-Ra%C3%A7as,-Classes,-Profiss%C3%B5es-e-Habilidades)
   * Sistema de Habilidades
